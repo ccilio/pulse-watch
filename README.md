@@ -33,10 +33,6 @@ Sistema full-stack de monitoramento de uptime com Status Page pública, inspirad
 
 ![Status Page pública](docs/status-page.png)
 
-### Cadastro
-
-![Página de criação de conta](docs/register.png)
-
 ## Funcionalidades
 
 ### Monitoramento e incidentes
