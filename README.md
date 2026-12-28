@@ -25,17 +25,17 @@ Sistema full-stack de monitoramento de uptime com Status Page pública, inspirad
 
 ## Preview
 
-### Status Page
-
-![Status Page pública](docs/status-page.png)
-
-### Dashboard
+### Dashboard privado
 
 ![Dashboard privado](docs/dashboard.png)
 
-### Gráfico de latência
+### Status Page pública
 
-![Gráfico de latência](docs/latency-chart.png)
+![Status Page pública](docs/status-page.png)
+
+### Cadastro
+
+![Página de criação de conta](docs/register.png)
 
 ## Funcionalidades
 
