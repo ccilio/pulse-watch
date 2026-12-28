@@ -221,6 +221,6 @@ Os testes unitários em `api/src/lib/metrics.test.ts` cobrem as métricas e regr
 
 ## Autor
 
-**Seu Nome**
+**Gabriel Cecilio**
 
-[GitHub](https://github.com/SEU-USUARIO) · [LinkedIn](https://www.linkedin.com/in/SEU-PERFIL)
+[ccilio](https://github.com/ccilio) · [LinkedIn](https://www.linkedin.com/in/SEU-PERFIL)
